@@ -1,0 +1,132 @@
+{
+  "item": {
+    "id": "com.dreamqiu.atlas.pdta",
+    "restype": "other",
+    "name": "请勿乱动",
+    "description": "同事临时离开，请你替他看一会儿机器。临走前，他只交代了一件事——请勿乱动。\n\n屏幕上是一座安静的城市，面前只有一颗醒目的红色按钮。你会老老实实等他回来，还是忍不住按一下？\n\n《请勿乱动》是一款像素风解谜游戏。仔细观察操作台上的每处变化，读一读墙角的说明，试试新出现的开关。看似毫不相干的数字、图案和符号，也许正好能解开下一道机关。\n\n机器里藏着 25 种结局。每发现一种，就能点亮一盏黄灯。拉下重启杆，台面恢复原样，已经点亮的黄灯依然保留。换个顺序再试一次，看看这座城市会发生什么。\n\n在手环上横屏游玩，轻点操作，长按放大。卡住时可以打开结局图鉴，先看观察方向，再看解谜思路，最后由你决定是否查看完整答案。喜欢独立解谜，也可以一路不看提示，挑战「独立值班」。\n\n【支持的固件版本】\n小米手环 9　3.1.17、3.1.32、3.1.35\n小米手环 9 Pro　3.1.175、3.1.187、3.1.190\n小米手环 10　3.1.26、3.1.28、3.1.33\n小米手环 10 Pro　3.101.028、3.101.036、3.101.043\n小米手环 11　4.100.139、4.100.155、4.100.177、4.100.179、4.100.188\n购买前请核对手环型号和完整固件版本。其他版本请先在 AtlasHub 中确认兼容性。\n\n【安装与授权】\n本体需付费，每份授权绑定一只手环，换手环需另购。同一只手环可用原账号恢复授权。点击安装后由 AtlasHub 插件接管。请登录并核对手环和固件兼容性，首次使用需安装手环端管理器。\n\n如需帮助，请在 AtlasHub 的「我的」中打开「反馈与工单」。",
+    "preview": [
+      "media/01-pro-1.png",
+      "media/02-pro-2.png",
+      "media/03-pro-3.png",
+      "media/04-pro-4.png",
+      "media/05-pro-5.png",
+      "media/06-pro-6.png",
+      "media/07-pro-7.png",
+      "media/08-narrow-1.png",
+      "media/09-narrow-2.png",
+      "media/10-narrow-3.png",
+      "media/11-narrow-4.png",
+      "media/12-narrow-5.png",
+      "media/13-narrow-6.png",
+      "media/14-narrow-7.png",
+      "media/15-disclaimer.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.webp",
+    "author": [
+      {
+        "name": "Dreamqiu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "游戏主页",
+      "url": "https://atlashub.cn/?game=dreamqiu.pdta",
+      "icon": "globe"
+    },
+    {
+      "title": "AtlasHub用户交流群",
+      "url": "https://qm.qq.com/q/GUtwo7B8se",
+      "icon": "chats-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    },
+    "xmb9": {
+      "version": "1.0.0",
+      "file_name": "",
+      "versionCode": 3,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "首次发布，包含 25 种结局、结局图鉴与三级中文提示。"
+        }
+      ]
+    }
+  },
+  "ext": {
+    "pluginInstall": {
+      "plugin": "AtlasHub",
+      "data": {
+        "game_id": "dreamqiu.pdta"
+      }
+    }
+  }
+}
